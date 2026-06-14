@@ -1,0 +1,12 @@
+{
+  "environment": "staging",
+  "retry": {
+    "maxRetries": 3,
+    "retryDelay": 2000
+  },
+  "timeouts": {
+    "implicit": 15000,
+    "explicit": 45000,
+    "pageLoad": 90000
+  }
+}

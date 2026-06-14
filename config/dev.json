@@ -1,0 +1,8 @@
+{
+  "environment": "dev",
+  "reporting": {
+    "logs": {
+      "level": "debug"
+    }
+  }
+}

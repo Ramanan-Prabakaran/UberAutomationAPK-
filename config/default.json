@@ -1,0 +1,55 @@
+{
+  "environment": "dev",
+  "appium": {
+    "host": "127.0.0.1",
+    "port": 4723,
+    "path": "/",
+    "logLevel": "info"
+  },
+  "device": {
+    "platformName": "Android",
+    "platformVersion": "14",
+    "deviceName": "Android Emulator",
+    "appPackage": "com.ubercab",
+    "appActivity": "com.ubercab.presidio.app.core.root.RootActivity",
+    "automationName": "UiAutomator2",
+    "newCommandTimeout": 300
+  },
+  "credentials": {
+    "email": {
+      "username": "broshi1+test+hktv@ext.uber.com",
+      "password": "Uber@1234"
+    },
+    "mobile": {
+      "phoneNumber": "(265) 197-6333",
+      "password": "Uber@1234"
+    }
+  },
+  "parallel": {
+    "maxInstances": 1,
+    "devicePool": []
+  },
+  "retry": {
+    "maxRetries": 2,
+    "retryDelay": 1000
+  },
+  "reporting": {
+    "allure": {
+      "outputDir": "./allure-results",
+      "clean": true
+    },
+    "screenshots": {
+      "enabled": true,
+      "path": "./screenshots"
+    },
+    "logs": {
+      "path": "./logs",
+      "level": "info"
+    }
+  },
+  "timeouts": {
+    "implicit": 10000,
+    "explicit": 30000,
+    "pageLoad": 60000
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "environment": "prod",
+  "parallel": {
+    "maxInstances": 3,
+    "devicePool": []
+  },
+  "retry": {
+    "maxRetries": 1,
+    "retryDelay": 500
+  },
+  "reporting": {
+    "logs": {
+      "level": "warn"
+    }
+  }
+}
